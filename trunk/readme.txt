@@ -2,7 +2,7 @@
 Contributors: stachredeker
 Tags: w3 total cache, cache, elementor, flush cache, page cache
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 2.0.0
 License: GPLv3 or later
